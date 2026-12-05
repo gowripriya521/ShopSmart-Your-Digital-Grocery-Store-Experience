@@ -1,5 +1,5 @@
 # 🛒 ShopSmart – Your Digital Grocery Store Experience
-
+                    
 <p align="center">
   <b>Smart Shopping • Easy Ordering • Digital Grocery Experience</b>
 </p>
