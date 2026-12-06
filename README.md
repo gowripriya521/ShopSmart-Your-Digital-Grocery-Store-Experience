@@ -2,7 +2,7 @@
                     
 <p align="center">
   <b>Smart Shopping • Easy Ordering • Digital Grocery Experience</b>
-</p>
+</p>            
 
 <p align="center">
   A full-stack online grocery shopping application built using the MERN Stack, providing a convenient platform for customers to explore products, manage shopping carts, place orders, and enjoy a seamless digital shopping experience.
